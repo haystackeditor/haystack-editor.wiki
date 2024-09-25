@@ -7,7 +7,7 @@ After cloning and building the repo, check out the[ issues list](https://github.
 In order to download necessary tools, clone the repository, and install dependencies via npm, you need network access.
 You'll need the following tools:
 * \[VERY IMPORTANT\] Our modified [pixi js](https://github.com/haystackeditor/pixijs)
-  * This is a modified form of the pixijs library and must be put into the same directory as the main haystack-editor repo
+  * Our pixi js repo holds a modified form of the pixijs library. You must clone it into the same directory that `haystack-code-editor` has been cloned into.
     * After cloning this repo, run build-scripts/edit-npm-modules.sh in the haystack-editor repo to copy over the files correctly    
 * [Git](https://git-scm.com/)
 * [Node.JS](https://nodejs.org/en/download/prebuilt-binaries), x64 or ARM64, version >=20.x
