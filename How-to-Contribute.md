@@ -8,7 +8,10 @@ In order to download necessary tools, clone the repository, and install dependen
 You'll need the following tools:
 * \[VERY IMPORTANT\] Our modified [pixi js](https://github.com/haystackeditor/pixijs)
   * Our pixi js repo holds a modified form of the pixijs library. You must clone it into the same directory that `haystack-editor` has been cloned into.
-    * After cloning this repo, run build-scripts/edit-npm-modules.sh in the haystack-editor repo to copy over the files correctly    
+  * You must build the pixi repo (`npm i`, `npm run build`)
+  * After cloning and building this repo, run `build-scripts/edit-npm-modules.sh` in the haystack-editor repo. This will copy several files from our pixi repo into your node_modules
+    * You should re-run `build-scripts/edit-npm-modules.sh` whenever you run `yarn` in `haystack-editor`
+    * Don't bother doing this until after you've run `yarn` in `haystack-editor` for the first time. Otherwise, your `npm_modules` directory won't exist and nothing will happen
 * [Git](https://git-scm.com/)
 * [Node.JS](https://nodejs.org/en/download/prebuilt-binaries), x64 or ARM64, version >=20.x
     * Windows: do not pick the option to install Windows Build Tools, see the step below for instructions
