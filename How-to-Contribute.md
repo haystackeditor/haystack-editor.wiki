@@ -72,19 +72,16 @@ Errors and warnings will show in the console while developing Haystack. If you u
 
 ### Run
 To test the changes, you launch a development version of Haystack on the workspace `haystack-editor`, which you are currently editing.
-To test changes with a remote, use the "TestResolver" in your Haystack Editor - Dev window which creates a fake remote window. Search Command Palette for TestResolver. More information is at[ https://github.com/microsoft/vscode/issues/162874#issuecomment-1271774905](https://github.com/microsoft/vscode/issues/162874#issuecomment-1271774905).
 
 ### Desktop
 Running on Electron with extensions run in NodeJS:
 macOS and Linux
 ```
 ./scripts/haystack-editor.sh
-./scripts/haystack-editor-cli.sh # for running CLI commands (eg --version)
 ```
 Windows
 ```
 .\scripts\haystack-editor.bat
-.\scripts\haystack-editor-cli.bat
 ```
 👉 Tip! If you receive an error stating that the app is not a valid Electron app, it probably means you didn't run `yarn watch` first.
 
