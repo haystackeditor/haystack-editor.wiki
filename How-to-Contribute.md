@@ -87,6 +87,7 @@ Windows
 .\scripts\haystack-editor.bat
 ```
 👉 Tip! If you receive an error stating that the app is not a valid Electron app, it probably means you didn't run `yarn watch` first.
+
 👉 Tip! If you see a blank screen when Haystack loads, consider whether you have executed the pixi js steps in the Prerequisites: https://github.com/haystackeditor/haystack-editor/wiki/How-to-Contribute#prerequisites. You might have to run `build-scripts/edit-npm-modules.sh` again.
 
 ## Debugging
