@@ -21,9 +21,9 @@ You'll need the following tools:
         * open a command prompt and run npm config edit and add or modify the msvs_version setting equal to your vs version. (e.g. msvs_version=2022 for visual studio 2022)
         * Warning: Make sure your profile path only contains ASCII letters, e.g. John, otherwise, it can lead to[ node-gyp usage problems (nodejs/node-gyp/issues#297)](https://github.com/nodejs/node-gyp/issues/297)
         * Note: Building and debugging via the Windows subsystem for Linux (WSL) is currently not supported.
-    * pixi js	
-        * This is a modified form of [pixi js ](https://github.com/AkshaySG14/pixijs)and must be put into the same directory as the main haystack-editor repo
-        * After cloning this repo, run edit-npm-modules.sh in the haystack-editor repo to copy over the files correctly    
+    * Our modified [pixi js](https://github.com/haystackeditor/pixijs)
+        * This is a modified form of the pixijs library and must be put into the same directory as the main haystack-editor repo
+        * After cloning this repo, run build-scripts/edit-npm-modules.sh in the haystack-editor repo to copy over the files correctly    
     * Windows WSL2:[ https://github.com/microsoft/vscode/wiki/Selfhosting-on-Windows-WSL](https://github.com/microsoft/vscode/wiki/Selfhosting-on-Windows-WSL)
     * macOS
         * [Xcode](https://developer.apple.com/xcode/resources/) and the Command Line Tools, which will install gcc and the related toolchain containing make
