@@ -87,18 +87,8 @@ Windows
 .\scripts\haystack-editor.bat
 ```
 👉 Tip! If you receive an error stating that the app is not a valid Electron app, it probably means you didn't run `yarn watch` first.
+👉 Tip! If you see a blank screen when Haystack loads, consider whether you have executed the pixi js steps in the Prerequisites: https://github.com/haystackeditor/haystack-editor/wiki/How-to-Contribute#prerequisites. You might have to run `build-scripts/edit-npm-modules.sh` again.
 
-### Haystack for the Web
-Extensions and UI run in the browser.
-👉 Besides `yarn watch` also run `yarn watch-web` to build the web bits for the built-in extensions.
-macOS and Linux
-```
-./scripts/haystack-editor-web.sh
-```
-Windows
-```
-.\scripts\haystack-editor-web.bat
-```
 ## Debugging
 Haystack has a multi-process architecture and your code is executed in different processes.
 The render process runs the UI code inside the Shell window. To debug code running in the render you can either use Haystack or the Chrome Developer Tools.
