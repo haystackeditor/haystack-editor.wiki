@@ -4,6 +4,12 @@ Create a floating minimap in Haystack that accurately depicts where editors on t
 * Minimap items should display the label of the editor when hovered
 * The viewport of the minimap should be based on the union of the bounding boxes of all editors
 
+# User-provided connections
+Allow users to manually connect code.
+* Easiest version of this feature is to make the user manually draw the connection
+* Connections should persist (i.e. we should remember what connections exist)
+* Users should be able to specify mappings e.g. "./common" to "web/shared/common"
+
 # Group editors together
 Create an action that allows different editors to be grouped together, similar to Figma.
 * When an individual item in a group is dragged or resized, every item in the group should be dragged or resized
@@ -27,6 +33,9 @@ Moving pinned editors should cause them to aggressively tile the screen.
 # Create a mechanism for labeling editors with user input
 Pretty self-explanatory. The user should be able to perform an action that allows them to input a specific label that exists for the lifetime of an editor.
 * How do we distinguish between the file name and label?
+
+# Terminals on canvas
+* Quite self-explanatory; allow the creation of terminals on the canvas itself as opposed to being a window
 
 # Create a more semantic grouping system
 This is a feature that should be prioritized LAST. The idea behind is that the codebase should be organized and categorized by the function of the file/symbol e.g. UI components, databases, etc.
