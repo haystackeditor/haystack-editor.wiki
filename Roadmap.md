@@ -10,8 +10,14 @@ Allow users to manually connect code.
 * Connections should persist (i.e. we should remember what connections exist)
 * Users should be able to specify mappings e.g. "./common" to "web/shared/common"
 
+# Duplicate editors
+Editors should be able to be duplicated through CMD/CTRL+D or OPT/ALT+drag
+* Duplicated editors should be have a faint outline when one editor is selected
+* Unrelated to this feature, but symbols of the same file should be highlighted together in the same way
+
 # Group editors together
 Create an action that allows different editors to be grouped together, similar to Figma.
+* Groups should be able to be expanded and collapsed. When collapsed, only show the most recent editor
 * When an individual item in a group is dragged or resized, every item in the group should be dragged or resized
 * Groups should be be visually distinct e.g. have a dashed outline that is faint
 * Recursive grouping should probably not be allowed
